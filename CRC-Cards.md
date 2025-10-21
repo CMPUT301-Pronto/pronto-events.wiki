@@ -11,21 +11,13 @@ These represent the different types of users in the system.
 
 ## User (Abstract Base Class)
  CLASS: User (Abstract)  
-| RESPONSIBILITIES   | COLLABORATORS |
+| RESPONSIBILITIES | COLLABORATORS | 
+| --------------- | --------------- | 
 | • Store device ID | • Profile | 
 | • Store user role | • DeviceAuthenticator | 
 | • Authenticate user | | 
 | • Manage profile reference |  | 
 | • Provide role identification |  | 
-
-
-| RESPONSIBILITIES | COLLABORATORS | 
-| --------------- | --------------- | 
-| • Store device ID | • Profile | 
-| • Store user role | • DeviceAuthenticator | 
-| • Authenticate user | Row 3 Column 2 | 
-| Row 3 Column 1 | Row 3 Column 2 | 
-| Row 3 Column 1 | Row 3 Column 2 | 
  
 
 
