@@ -18,4 +18,4 @@ Welcome to the pronto-events wiki!
   - [Product Backlog](https://github.com/CMPUT301-Pronto/pronto-events/issues)
   - [CRC Cards](https://github.com/CMPUT301-Pronto/pronto-events/wiki/CRC-Cards)
 - Part3
-  - [StoryBoard](https://github.com/CMPUT301-Pronto/pronto-events/wiki/StoryBoard)
+  - [UI Mockups and StoryBoard](https://github.com/CMPUT301-Pronto/pronto-events/wiki/StoryBoard)
