@@ -14,3 +14,8 @@ Welcome to the pronto-events wiki!
 - Part1
 - Part2
  - [Product Backlog](https://github.com/CMPUT301-Pronto/pronto-events/issues)
+
+- Item 1
+- Item 2
+  - Sub-item 2.1
+  - Sub-item 2.2
