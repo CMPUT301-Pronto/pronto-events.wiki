@@ -22,8 +22,6 @@ These represent the different types of users in the system.
 
 **Notes:** Abstract base class. Entrant, Organizer, and Administrator all extend from User
 
-# System Roles and Entities
-
 ## Entrant
 
 | **CLASS:** Entrant |  |
