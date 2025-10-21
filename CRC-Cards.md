@@ -10,8 +10,7 @@ Each card shows a class's responsibilities (what it knows and does) and collabor
 These represent the different types of users in the system.
 
 ## User (Abstract Base Class)
-| CLASS: User (Abstract)  |
-| ---------------  | --------------- |
+ CLASS: User (Abstract)  
 | RESPONSIBILITIES   | COLLABORATORS |
 | • Store device ID | • Profile | 
 | • Store user role | • DeviceAuthenticator | 
