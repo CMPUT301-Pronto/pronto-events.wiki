@@ -1,5 +1,5 @@
 Welcome to the pronto-events wiki!
-# MEMEBERS
+# Members:
 
 | CCID          | Github Username |
 | ------------- | --------        |
@@ -10,3 +10,9 @@ Welcome to the pronto-events wiki!
 | svsingh       |   svskaushik    |
 | jmak2         |   jmak2-bot     | 
 
+# Project Milestones
+* Part1
+
+* Part2
+* Part3
+* Part4
