@@ -18,6 +18,62 @@ These represent the different types of users in the system.
 | • Authenticate user | | 
 | • Manage profile reference |  | 
 | • Provide role identification |  | 
+**Related User Stories:** US 01.07.01
+
+**Notes:** Abstract base class. Entrant, Organizer, and Administrator all extend from User
+
+## Entrant
+
+`text┌─────────────────────────────────────────────────────────────────┐
+│ CLASS: Entrant                                                  │
+├─────────────────────────────────────────────────────────────────┤
+│ RESPONSIBILITIES              │ COLLABORATORS                   │
+│                               │                                 │
+│ • Join event waiting lists    │ • Event                         │
+│ • Leave waiting lists         │ • WaitingList                   │
+│ • Accept lottery invitations  │ • Notification                  │
+│ • Decline invitations         │ • QRCodeScanner                 │
+│ • View event history          │ • Profile                       │
+│ • Scan QR codes for events    │ • Lottery                       │
+│ • Filter events by interests  │                                 │
+│ • View waiting list status    │                                 │
+└─────────────────────────────────────────────────────────────────┘`
+
+| Column 1 Header | Column 2 Header | 
+| --------------- | --------------- | 
+| Row 1 Column 1 | Row 1 Column 2 | 
+| Row 2 Column 1 | Row 2 Column 2 | 
+| Row 3 Column 1 | Row 3 Column 2 | 
+
+
+| Column 1 Header | Column 2 Header | 
+| --------------- | --------------- | 
+| Row 1 Column 1 | Row 1 Column 2 | 
+| Row 2 Column 1 | Row 2 Column 2 | 
+| Row 3 Column 1 | Row 3 Column 2 | 
+
+
+
+| Column 1 Header | Column 2 Header | 
+| --------------- | --------------- | 
+| Row 1 Column 1 | Row 1 Column 2 | 
+| Row 2 Column 1 | Row 2 Column 2 | 
+| Row 3 Column 1 | Row 3 Column 2 | 
+
+
+
+| Column 1 Header | Column 2 Header | 
+| --------------- | --------------- | 
+| Row 1 Column 1 | Row 1 Column 2 | 
+| Row 2 Column 1 | Row 2 Column 2 | 
+| Row 3 Column 1 | Row 3 Column 2 | 
+
+
+| Column 1 Header | Column 2 Header | 
+| --------------- | --------------- | 
+| Row 1 Column 1 | Row 1 Column 2 | 
+| Row 2 Column 1 | Row 2 Column 2 | 
+| Row 3 Column 1 | Row 3 Column 2 | 
  
 
 
