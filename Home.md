@@ -14,6 +14,7 @@ Welcome to the pronto-events wiki!
 
 - Part1
   - [Backlog](https://github.com/CMPUT301-Pronto/pronto-events/issues)
+  - [In google doc](https://docs.google.com/spreadsheets/d/1DTDvWBV6_aNhnxvgA9DodxtVkDF5oUmFYmeO1Z0SkMU/edit?gid=0#gid=0)
 - Part2
   - [Product Backlog](https://github.com/CMPUT301-Pronto/pronto-events/issues)
   - [CRC Cards](https://github.com/CMPUT301-Pronto/pronto-events/wiki/CRC-Cards)
