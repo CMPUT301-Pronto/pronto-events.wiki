@@ -1,5 +1,5 @@
 Meeting/ Communication:
-- All communications were done though a group discord, all members actively participated in discussions regarding work
+- All communications were done though a group discord, all members actively participated in discussions regarding work and personal deadlines
 
 Product Backlog:
 - svsingh (Compiled Backlog and user stories onto google sheets), bsong2 (transferred all google sheet backlog to GitHub)
