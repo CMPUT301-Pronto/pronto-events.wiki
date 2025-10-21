@@ -12,7 +12,7 @@ Welcome to the pronto-events wiki!
 
 # Project Milestones
 * Part1
-
+[Product Backlog](https://github.com/CMPUT301-Pronto/pronto-events/issues)
 * Part2
 * Part3
 * Part4
