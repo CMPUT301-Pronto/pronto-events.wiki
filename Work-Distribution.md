@@ -3,6 +3,7 @@ Product Backlog:
 
 User Interface Mockups and Storyboard Sequences: 
 - UI Mockups: gunish (Entrant screens, Organizer Screens, Admin Screens), arafat1 (Entrant screens, Organizer Screens), myu9 (Admin screens)
+
 - Storyboard Sequences: jmak2 (Entrant Storyboard, Organizer Storyboard, Shared Storyboard, Uploaded Storyboard sequence/UI mockups to GitHub), myu9 (Admin Storyboard), arafat1 (Entrant Storyboard, Organizer Storyboard, Fine tuning/ Fixing up storyboard sequences )
 
 Object-Oriented Analysis:
