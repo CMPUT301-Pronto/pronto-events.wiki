@@ -26,7 +26,7 @@ Welcome to the pronto-events wiki!
 | CCID          | Work Distribution |
 | ------------- | --------          |
 | arafat1       |                   |
-| bsong2        |                   |
+| bsong2        |a few organizer's mockup, acceptance criteria in issues|
 | myu9          |                   |
 | gunish        |                   |
 | svsingh       |                   |
