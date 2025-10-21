@@ -1,5 +1,5 @@
 # Story Board Screen Descriptions:
-[Screen Descriptions](https://cdn.discordapp.com/attachments/1420335772334030883/1430306263564157088/301ProjectDesignUIMockups.png?ex=68f94c03&is=68f7fa83&hm=8ab37614528d2e8aad4be8bfdad0c124f9757215a512abb3da0485fd0ee736b5&)
+[Screen Descriptions:](https://cdn.discordapp.com/attachments/1420335772334030883/1430306263564157088/301ProjectDesignUIMockups.png?ex=68f94c03&is=68f7fa83&hm=8ab37614528d2e8aad4be8bfdad0c124f9757215a512abb3da0485fd0ee736b5&)
 
 # Story Board Use Case Flows:
 
