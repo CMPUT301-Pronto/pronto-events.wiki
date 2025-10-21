@@ -18,11 +18,13 @@ These represent the different types of users in the system.
 | • Manage profile reference |  | 
 | • Provide role identification |  | 
 
-| Column 1 Header Column 2 Header |
-| Column 1 Header | Column 2 Header | 
+
+| RESPONSIBILITIES | COLLABORATORS | 
 | --------------- | --------------- | 
-| Row 1 Column 1 | Row 1 Column 2 | 
-| Row 2 Column 1 | Row 2 Column 2 | 
+| • Store device ID | • Profile | 
+| • Store user role | • DeviceAuthenticator | 
+| • Authenticate user | Row 3 Column 2 | 
+| Row 3 Column 1 | Row 3 Column 2 | 
 | Row 3 Column 1 | Row 3 Column 2 | 
  
 
