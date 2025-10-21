@@ -11,11 +11,8 @@ Welcome to the pronto-events wiki!
 | jmak2         |   jmak2-bot     | 
 
 # Project Milestones
+
 - Part1
 - Part2
- - [Product Backlog](https://github.com/CMPUT301-Pronto/pronto-events/issues)
-
-- Item 1
-- Item 2
-  - Sub-item 2.1
+  - [Product Backlog](https://github.com/CMPUT301-Pronto/pronto-events/issues)
   - Sub-item 2.2
