@@ -22,61 +22,105 @@ These represent the different types of users in the system.
 
 **Notes:** Abstract base class. Entrant, Organizer, and Administrator all extend from User
 
+# System Roles and Entities
+
 ## Entrant
 
-`text┌─────────────────────────────────────────────────────────────────┐
-│ CLASS: Entrant                                                  │
-├─────────────────────────────────────────────────────────────────┤
-│ RESPONSIBILITIES              │ COLLABORATORS                   │
-│                               │                                 │
-│ • Join event waiting lists    │ • Event                         │
-│ • Leave waiting lists         │ • WaitingList                   │
-│ • Accept lottery invitations  │ • Notification                  │
-│ • Decline invitations         │ • QRCodeScanner                 │
-│ • View event history          │ • Profile                       │
-│ • Scan QR codes for events    │ • Lottery                       │
-│ • Filter events by interests  │                                 │
-│ • View waiting list status    │                                 │
-└─────────────────────────────────────────────────────────────────┘`
+| **CLASS:** Entrant |  |
+|---------------------|--|
+| **Responsibilities** | **Collaborators** |
+| • Join event waiting lists  | • Event |
+| • Leave waiting lists       | • WaitingList |
+| • Accept lottery invitations | • Notification |
+| • Decline invitations       | • QRCodeScanner |
+| • View event history        | • Profile |
+| • Scan QR codes for events  | • Lottery |
+| • Filter events by interests |  |
+| • View waiting list status  |  |
 
-| Column 1 Header | Column 2 Header | 
-| --------------- | --------------- | 
-| Row 1 Column 1 | Row 1 Column 2 | 
-| Row 2 Column 1 | Row 2 Column 2 | 
-| Row 3 Column 1 | Row 3 Column 2 | 
+**Related User Stories:**  
+`US 01.01.01, US 01.01.02, US 01.01.03, US 01.01.04, US 01.02.03, US 01.05.01, US 01.05.02, US 01.05.03, US 01.05.04, US 01.05.05, US 01.06.01, US 01.06.02`
 
+**Notes:**  
+Primary user type. Interacts with waiting lists and receives lottery notifications.
 
-| Column 1 Header | Column 2 Header | 
-| --------------- | --------------- | 
-| Row 1 Column 1 | Row 1 Column 2 | 
-| Row 2 Column 1 | Row 2 Column 2 | 
-| Row 3 Column 1 | Row 3 Column 2 | 
+---
 
+## Organizer
 
+| **CLASS:** Organizer |  |
+|-----------------------|--|
+| **Responsibilities** | **Collaborators** |
+| • Create events               | • Event |
+| • Set registration periods    | • WaitingList |
+| • Generate QR codes           | • Lottery |
+| • View waiting list entrants  | • QRCodeGenerator |
+| • Execute lottery draws       | • Notification |
+| • Send notifications          | • EventPoster |
+| • Upload/update event posters | • Geolocation |
+| • Manage entrant selections   |  |
+| • Cancel entrants             |  |
+| • Export entrant lists        |  |
+| • Set waiting list capacity   |  |
+| • Enable/disable geolocation  |  |
 
-| Column 1 Header | Column 2 Header | 
-| --------------- | --------------- | 
-| Row 1 Column 1 | Row 1 Column 2 | 
-| Row 2 Column 1 | Row 2 Column 2 | 
-| Row 3 Column 1 | Row 3 Column 2 | 
+**Related User Stories:**  
+`US 02.01.01, US 02.01.04, US 02.02.01, US 02.02.02, US 02.02.03, US 02.03.01, US 02.04.01, US 02.04.02, US 02.05.01, US 02.05.02, US 02.05.03, US 02.06.01–05, US 02.07.01–03`
 
+**Notes:**  
+Most complex actor. Manages entire event lifecycle from creation through lottery execution.
 
+---
 
-| Column 1 Header | Column 2 Header | 
-| --------------- | --------------- | 
-| Row 1 Column 1 | Row 1 Column 2 | 
-| Row 2 Column 1 | Row 2 Column 2 | 
-| Row 3 Column 1 | Row 3 Column 2 | 
+## Administrator
 
+| **CLASS:** Administrator |  |
+|---------------------------|--|
+| **Responsibilities** | **Collaborators** |
+| • Browse all events     | • Event |
+| • Browse all profiles   | • Profile |
+| • Browse all images     | • EventPoster |
+| • Remove events         | • NotificationLog |
+| • Remove profiles       | • Organizer |
+| • Remove images         |  |
+| • Remove organizers     |  |
+| • Review notification logs |  |
 
-| Column 1 Header | Column 2 Header | 
-| --------------- | --------------- | 
-| Row 1 Column 1 | Row 1 Column 2 | 
-| Row 2 Column 1 | Row 2 Column 2 | 
-| Row 3 Column 1 | Row 3 Column 2 | 
- 
+**Related User Stories:**  
+`US 03.01.01, US 03.02.01, US 03.03.01, US 03.04.01, US 03.05.01, US 03.06.01, US 03.07.01, US 03.08.01`
 
+**Notes:**  
+System administrator with elevated privileges for moderation and content management.
 
+---
+
+# Entity Classes
+
+These represent the core data objects stored in the system.
+
+---
+
+## Event
+
+| **CLASS:** Event |  |
+|------------------|--|
+| **Responsibilities** | **Collaborators** |
+| • Store event ID              | • Organizer |
+| • Store name and description  | • WaitingList |
+| • Store event dates           | • EventPoster |
+| • Store location              | • QRCode |
+| • Store registration period   | • Lottery |
+| • Store capacity limit        |  |
+| • Track geolocation setting   |  |
+| • Maintain event status       |  |
+| • Validate registration times |  |
+| • Check capacity availability |  |
+
+**Related User Stories:**  
+`US 02.01.01, US 02.01.04, US 01.01.03, US 01.05.04, US 01.05.05`
+
+**Notes:**  
+Central entity. Contains all event details and connects to waiting list and lottery.
 
 
 
