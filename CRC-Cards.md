@@ -12,7 +12,7 @@ These represent the different types of users in the system.
 ## User (Abstract Base Class)
 | CLASS: User (Abstract)  |
 | --------------- | --------------- | --------------- |
-| RESPONSIBILITIES   | COLLABORATORS                    |
+| RESPONSIBILITIES   | COLLABORATORS |
 | • Store device ID | • Profile | 
 | • Store user role | • DeviceAuthenticator | 
 | • Authenticate user | | 
