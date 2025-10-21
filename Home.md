@@ -20,3 +20,14 @@ Welcome to the pronto-events wiki!
   - [CRC Cards](https://github.com/CMPUT301-Pronto/pronto-events/wiki/CRC-Cards)
 - Part3
   - [UI Mockups and StoryBoard](https://github.com/CMPUT301-Pronto/pronto-events/wiki/StoryBoard)
+
+# Meeting Minutes
+
+| CCID          | Work Distribution |
+| ------------- | --------          |
+| arafat1       |                   |
+| bsong2        |                   |
+| myu9          |                   |
+| gunish        |                   |
+| svsingh       |                   |
+| jmak2         |                   | 
